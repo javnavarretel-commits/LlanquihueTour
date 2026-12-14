@@ -1,6 +1,6 @@
 package model;
 
-public class Persona {
+public class Persona implements Registrable {
 
     private String nombre;
     private String rut;
@@ -66,4 +66,11 @@ public class Persona {
                 ", direccion=" + direccion +
                 '}';
     }
-}
+
+        @Override
+        public void mostrarResumen() {
+            System.out.println("Resumen de la persona");
+            System.out.println(toString());
+        }
+
+    }

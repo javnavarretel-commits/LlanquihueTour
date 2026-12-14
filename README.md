@@ -18,19 +18,41 @@ LlanquihueTour/
 └── src/
 ├── app/
 │   └── Main.java
-└── model/
-├── Direccion.java
-├── Persona.java
-└── Empleado.java
-service
-utilservices
+│
+├── model/
+│   ├── Direccion.java
+│   ├── Persona.java
+│   ├── Empleado.java
+│   ├── Registrable.java
+│   ├── GuiaTuristico.java
+│   └── Vehiculo.java
+│
+├── service/
+│   └── PersonaService.java
+│
+├── util/
+│   └── ArchivoUtil.java
+│
+├── data/
+│   └── GestorEntidades.java
+│
+└── ui/
+└── MenuPrincipal.java
+
 
 Descripción de las clases
 
-Direccion: almacena calle, número, comuna y región.
-Persona: almacena nombre, RUT, correo, teléfono y dirección.
-Empleado: hereda de Persona y agrega cargo y sueldo.
-Main: crea los objetos y muestra sus datos en consola.
+- Direccion: almacena calle, número, comuna y región.
+- Persona: almacena nombre, RUT, correo, teléfono y dirección.
+- Empleado: hereda de Persona y agrega cargo y sueldo.
+- Main: crea los objetos y muestra sus datos en consola.
+- Registrable: interfaz que establece el método mostrarResumen() para las clases que necesitan mostrar información.
+- GuiaTuristico: hereda de Empleado y agrega la especialidad del guía turístico.
+- Vehiculo: almacena patente, marca, modelo y año del vehículo.
+- PersonaService: permite administrar personas, cargarlas en listas, buscar registros y validar información.
+- ArchivoUtil: permite leer información desde archivos de texto.
+- GestorEntidades: administra las entidades registradas mediante un ArrayList, permitiendo agregar y mostrar guías turísticos y vehículos.
+- MenuPrincipal: muestra el menú interactivo mediante JOptionPane y permite registrar guías turísticos, vehículos y visualizar las entidades ingresadas.
 
 ⚙️ Instrucciones para ejecutar el proyecto
 
@@ -55,6 +77,15 @@ Getters y Setters
 Composición
 Herencia
 Método toString()
+Interfaces (Registrable)
+Implements
+Polimorfismo
+Sobreescritura de metodos (@override)
+Uso de ArrayList
+Instanceof
+JOptinePane
+Menu Interactivo
+Registro y visualizacion de guias turisticos y vehiculos
 
 🔗 Repositorio
 

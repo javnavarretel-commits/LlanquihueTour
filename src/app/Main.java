@@ -1,4 +1,3 @@
-
 package app;
 
 import model.Direccion;
@@ -7,6 +6,7 @@ import model.Empleado;
 import service.PersonaService;
 import util.ArchivoUtil;
 import java.util.ArrayList;
+import ui.MenuPrincipal;
 
 public class Main {
 
@@ -105,5 +105,11 @@ public class Main {
         } else {
             System.out.println("No se encontro ninguna persona.");
         }
+
+        System.out.println("\n--- SISTEMA DE REGISTRO ---");
+
+        MenuPrincipal menu = new MenuPrincipal();
+        menu.mostrarMenu();
+
     }
 }

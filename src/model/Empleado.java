@@ -44,4 +44,10 @@ public class Empleado extends Persona {
                 '}';
     }
 
-}
+        @Override
+        public void mostrarResumen() {
+            System.out.println("Resumen del empleado");
+            System.out.println(toString());
+        }
+
+    }
